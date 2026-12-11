@@ -1,0 +1,9 @@
+Property,Value
+Project,Cybersecurity Threat Analytics
+CSV_Files,8
+Total_Records,2830743
+Unique_Labels,15
+Numerical_Features,78
+Target_Column,Label
+Protocol_Column,Absent
+Timestamp_Column,Absent

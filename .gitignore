@@ -1,0 +1,21 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Private crendentials
+.env
+*.pem
+
+# Dataset files - avoid uploading large datasets
+data/raw/
+data/processed/cleaned/
+data/processed/threat_analysis/
+
+# Jupiter temporary files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store  

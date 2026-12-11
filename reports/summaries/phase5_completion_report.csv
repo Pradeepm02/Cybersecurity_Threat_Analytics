@@ -1,0 +1,15 @@
+Metric,Value
+Project,Cybersecurity Threat Analytics
+Phase,Phase 5 - Machine Learning Model Training
+Training_Sample_Records,79327
+Binary_Training_Records,16004
+Binary_Test_Records,4002
+Multiclass_Training_Records,63461
+Multiclass_Test_Records,15866
+Number_of_Features,78
+Number_of_Attack_Classes,15
+Best_Binary_Model,Random_Forest
+Best_Binary_F1,0.996
+Multiclass_Accuracy,0.9865
+Multiclass_Weighted_F1,0.9868
+Status,Training executed

@@ -1,0 +1,15 @@
+Metric,Value
+Project,Cybersecurity Threat Analytics
+Phase,Phase 7 - Threat Risk Analysis
+Total_Records_Processed,2830743
+Number_of_Cleaned_Files,8
+Number_of_Attack_Classes,15
+True_Positives,555114
+True_Negatives,2266557
+False_Positives,6540
+False_Negatives,2532
+Binary_Accuracy,0.9967951876945381
+Binary_Precision,0.9883558204873463
+Binary_Recall,0.9954594850496552
+Binary_F1,0.9918949343339587
+Status,Threat analysis executed

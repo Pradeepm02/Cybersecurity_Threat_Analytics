@@ -1,0 +1,4 @@
+Model,True_Negatives,False_Positives,False_Negatives,True_Positives
+Decision_Tree,1996,5,14,1987
+Random_Forest,1998,3,13,1988
+Logistic_Regression,1825,176,113,1888

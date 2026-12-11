@@ -1,0 +1,6 @@
+Feature,Lower_Bound,Upper_Bound,Outlier_Count,Outlier_Percentage
+Flow Duration,-1807471.75,3012850.25,6405,22.875
+Total Fwd Packets,-3.5,8.5,3717,13.275
+Total Backward Packets,-3.5,8.5,2925,10.446428571428571
+Packet Length Mean,-143.2442308125,254.7403846875,4430,15.821428571428573
+Flow Bytes/s,-278770.6537275,464936.81079649995,5333,19.0716303687015

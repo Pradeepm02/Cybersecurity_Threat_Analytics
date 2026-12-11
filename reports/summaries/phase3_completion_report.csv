@@ -1,0 +1,14 @@
+Property,Result
+Project,Cybersecurity Threat Analytics
+Original_CSV_Files,8
+Cleaned_CSV_Files,8
+Original_Records,2830743
+Cleaned_Records,2830743
+Removed_Missing_Target,0
+Original_Features,78
+Target_Column,Label
+Binary_Target,Attack_Status
+Unique_Attack_Labels,15
+Remaining_Infinity,0
+Duplicate_Removal,Not performed
+Preprocessing,Chunk-based

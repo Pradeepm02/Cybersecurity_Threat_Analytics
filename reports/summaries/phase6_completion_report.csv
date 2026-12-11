@@ -1,0 +1,13 @@
+Metric,Value
+Project,Cybersecurity Threat Analytics
+Phase,Phase 6 - Model Comparison
+Best_Binary_Model_By_F1,Random_Forest
+Best_Binary_F1,0.9959919839679359
+Best_Binary_Recall,0.993503248375812
+Multiclass_Model,Random Forest
+Multiclass_Accuracy,0.9865120383209378
+Multiclass_Balanced_Accuracy,0.8947021725283694
+Multiclass_Weighted_F1,0.9867736436852108
+Multiclass_Macro_F1,0.9117525454632422
+Features_Analyzed,78
+Status,Comparison executed

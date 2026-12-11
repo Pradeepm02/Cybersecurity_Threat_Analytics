@@ -1,0 +1,11 @@
+Metric,Value
+Project,Cybersecurity Threat Analytics
+Phase,Phase 4 - Statistical Analysis
+Total_Cleaned_Records,2830743
+Number_of_Attack_Classes,15
+Statistical_Sample_Records,22192
+Features_Analyzed,6
+Mann_Whitney_Tests,6
+Kruskal_Wallis_Tests,6
+ANOVA_Tests,6
+Status,Analysis executed

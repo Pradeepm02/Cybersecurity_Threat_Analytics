@@ -1,0 +1,9 @@
+Source_File,Total_Records,Predicted_Attacks
+threat_predictions_cleaned_Wednesday-workingHours.pcap_ISCX.csv,692703,251749
+threat_predictions_cleaned_Monday-WorkingHours.pcap_ISCX.csv,529918,1004
+threat_predictions_cleaned_Tuesday-WorkingHours.pcap_ISCX.csv,445909,14460
+threat_predictions_cleaned_Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,1465
+threat_predictions_cleaned_Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,159673
+threat_predictions_cleaned_Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,128441
+threat_predictions_cleaned_Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,2334
+threat_predictions_cleaned_Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,2528

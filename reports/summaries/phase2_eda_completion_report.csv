@@ -1,0 +1,11 @@
+Property,Result
+Project,Cybersecurity Threat Analytics
+Dataset_Files,8
+Total_Records,2830743
+Unique_Attack_Labels,15
+Numerical_Features,78
+EDA_Sample_Records,28000
+Correlation_Analysis,Completed
+Outlier_Analysis,Completed
+Missing_Value_Analysis,Completed
+Attack_Distribution,Completed

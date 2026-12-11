@@ -1,0 +1,15 @@
+Attack_Type,Total_Records
+DoS Hulk,231185
+PortScan,159562
+DDoS,127890
+DoS GoldenEye,10554
+FTP-Patator,7964
+SSH-Patator,5966
+DoS slowloris,5791
+DoS Slowhttptest,5720
+Bot,2904
+BENIGN,1723
+Web Attack ï¿½ Brute Force,1331
+Web Attack ï¿½ XSS,1040
+Web Attack ï¿½ Sql Injection,19
+Infiltration,5
